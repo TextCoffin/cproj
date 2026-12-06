@@ -1,38 +1,40 @@
+//7x7.cpp
 #include <iostream>
-
-const int y = 7, x = 7;
-int mas[y][x]; // mas - 7x7
+#include "7x7.h"
 
 
+//const int y = 7, x = 7;
+std::string/*int*/ mas[y][x]; // mas - 7x7
+
+
+int i = 0;
+int o = 0;
 // show the main massif
-int show(){
+int /*modifiable::*/show() /*const*/{
 	std::cout << "y" << std::endl;
-
 	
-	for(int i = 0; y > i; i++){
+	
+	for(i = 0; y > i; i++){
 		std::cout << i;
 		std::cout << "|";
-	for(int o = 0; x > o; o++){
-	//do{
+	for(o = 0; x > o; o++){
 		std::cout << mas[i][o] << ";";
 		if(o == 6){
 		std::cout << "\n";
-		}//end if	
-	//}while(o > x);//end do(while)
-	
-	}//end 2 for
-	}//end 1 for
+		/*if*/}	
+
+		/*2*/}
+	/*1*/}
 
 	std::cout << " ";
 	for(int z = 0; z < x;z++){
-	std::cout << " -";}//end for z
+		/*z*/std::cout << " -";}
 	
 	std::cout << " x" << std::endl;
 
 	std::cout << " ";
 	for(int z_z = 0; z_z < x;z_z++){
-	std::cout << " " << z_z;}//end for z_z
-
+		/*z_z*/std::cout << " " << z_z;}
 
 	return 0;
 }
@@ -146,7 +148,7 @@ int ui(){
 	return 0;
 }
 
-int main(){
+int start(){
 	char choise = 'y';
 	while(choise == 'y' || choise == 'Y'){	
 	ui();
